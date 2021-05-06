@@ -1,1 +1,9 @@
-This is the architecture section
+The architecture is as follows:
+
+
+A Runner, split up in threads. Each thread consume an address space. An address space is a section of the application css. In React, this could be a container. Each address space have a test file or multiple test files. In concept, this would translate to components. 
+
+
+Runner -> Thread
+               -> Address Space 
+                   -> Suite
