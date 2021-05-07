@@ -8,4 +8,4 @@ Runner -> Thread
                -> Address Space 
                    -> Suite
 
-Alternative: Using Jest, extend their matchers.
+Alternative: Using Jest, extend their matchers. Use regexp to search for tests, use cache with this to cache used files and their differences. Maybe jest-hastemap.
