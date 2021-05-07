@@ -9,3 +9,9 @@ Runner -> Thread
                    -> Suite
 
 Alternative: Using Jest, extend their matchers. Use regexp to search for tests, use cache with this to cache used files and their differences. Maybe jest-hastemap.
+
+
+
+## React
+
+React component gets converted to string. Use sourcemap to locate which component needs to change. Maybe this is best done through the browser?
