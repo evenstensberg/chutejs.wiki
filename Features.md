@@ -1,2 +1,3 @@
 - [Stylelint](https://github.com/stylelint/stylelint/blob/master/docs/user-guide/usage/node-api.md)
 - CSS static properties such as `color: blue` or `display: flex`
+- Used classnames in their div elements
