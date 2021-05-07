@@ -7,3 +7,5 @@ A Runner, split up in threads. Each thread consume an address space. An address 
 Runner -> Thread
                -> Address Space 
                    -> Suite
+
+Alternative: Using Jest, extend their matchers.
